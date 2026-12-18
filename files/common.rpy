@@ -506,6 +506,4 @@ translate spanish strings:
     old "Parsing the script failed."
     new "La compilación del script falló."
     
-    old "Return"
-    new "Volver"
 

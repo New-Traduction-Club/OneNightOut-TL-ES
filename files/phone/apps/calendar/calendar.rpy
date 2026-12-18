@@ -4,93 +4,92 @@ translate spanish strings:
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Monday"
-    new ""
+    new "Lunes"
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Tuesday"
-    new ""
+    new "Martes"
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Wednesday"
-    new ""
+    new "Miércoles"
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Thursday"
-    new ""
+    new "Jueves"
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Friday"
-    new ""
+    new "Viernes"
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Saturday"
-    new ""
+    new "Sábado"
 
     # game/phone/apps/calendar/calendar.rpy:23
     old "Sunday"
-    new ""
+    new "Domingo"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "January"
-    new ""
+    new "Enero"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "February"
-    new ""
+    new "Febrero"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "March"
-    new ""
+    new "Marzo"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "April"
-    new ""
+    new "Abril"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "May"
-    new ""
+    new "Mayo"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "June"
-    new ""
+    new "Junio"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "July"
-    new ""
+    new "Julio"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "August"
-    new ""
+    new "Agosto"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "September"
-    new ""
+    new "Septiembre"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "October"
-    new ""
+    new "Octubre"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "November"
-    new ""
+    new "Noviembre"
 
     # game/phone/apps/calendar/calendar.rpy:35
     old "December"
-    new ""
+    new "Diciembre"
 
     # game/phone/apps/calendar/calendar.rpy:178
     old "Calendar"
-    new ""
+    new "Calendario"
 
     # game/phone/apps/calendar/calendar.rpy:228
     old "[calendar.month_name!t]-[calendar.year]"
-    new ""
+    new "[calendar.month_name!t] de [calendar.year]"
 
     # game/phone/apps/calendar/calendar.rpy:233
     old "Notes:"
-    new ""
+    new "Notas:"
 
     # game/phone/apps/calendar/calendar.rpy:243
     old "No description provided."
-    new ""
-
+    new "Sin descripción."

@@ -64,7 +64,7 @@ translate spanish strings:
 
     # game/screens.rpy:546
     old "Quit"
-    new "Salir de DDLC"
+    new "Salir"
 
     # game/screens.rpy:745
     old "Return"
@@ -80,7 +80,7 @@ translate spanish strings:
 
     # game/screens.rpy:962
     old "{#file_time}%A, %B %d %Y, %H:%M"
-    new "{#file_time}%A, %B %d %Y, %H:%M"
+    new "{#file_time}%A, %d de %B de %Y, %H:%M"
 
     # game/screens.rpy:962
     old "empty slot"
@@ -140,11 +140,11 @@ translate spanish strings:
 
     # game/screens.rpy:1235
     old "Test"
-    new "Test"
+    new "Probar"
 
     # game/screens.rpy:1239
     old "Voice Volume"
-    new "Voice Volume" # esto no se usa
+    new "Volumen de voz"
 
     # game/screens.rpy:1254
     old "Mute All"
@@ -172,9 +172,29 @@ translate spanish strings:
 
     # game/screens.rpy:2093
     old "{#in language font}Please select a language"
-    new "{#in language font}Por favor, seleccione un idioma"
+    new "{#in language font}Por favor, elige un idioma"
 
     # game/screens.rpy:2114
     old "{#in language font}Select"
     new "{#in language font}Seleccionar"
+
+    # game/screens.rpy:512
+    old "Please enter your name"
+    new "Por favor, introduce tu nombre"
+
+    # game/screens.rpy:850
+    old "Hey there! It's Kermit & R-TwoSix, the creators of this mod. Thank you so much for playing!\n"
+    new "¡Hola! Somos Kermit y R-TwoSix, los creadores de este mod. ¡Muchas gracias por jugar!\n"
+
+    # game/screens.rpy:851
+    old "Also, Rate Code 69 DX."
+    new "Además, valorad Code 69 DX."
+
+    # game/screens.rpy:852
+    old "Made with bronya_rands's {a=https://github.com/GanstaKingofSA/DDLCModTemplate2.0}DDLC Mod Template 2.0{/a}.\nCopyright © 2019-%s Azariel Del Carmen (bronya_rand). All rights reserved.\n"
+    new "Hecho con {a=https://github.com/GanstaKingofSA/DDLCModTemplate2.0}DDLC Mod Template 2.0{/a} de bronya_rand.\nCopyright © 2019-%s Azariel Del Carmen (bronya_rand). Todos los derechos reservados.\n"
+
+    # game/screens.rpy:853
+    old "Doki Doki Literature Club. Copyright © 2017 Team Salvato. All rights reserved.\n"
+    new "Doki Doki Literature Club. Copyright © 2017 Team Salvato. Todos los derechos reservados.\n"
 

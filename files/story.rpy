@@ -22,7 +22,7 @@ translate spanish story_5560d873:
 translate spanish story_b3021a55:
 
     # "And her looks...{w=0.4}{nw}" (what_size=8)
-    "Y la manera en la que se ve...{w=0.4}{nw}" (what_size=8)
+    "Y lo guapa que es...{w=0.4}{nw}" (what_size=8)
 
 # game/story.rpy:19
 translate spanish story_1ff49ae5:
@@ -82,7 +82,7 @@ translate spanish story_eca37c0c:
 translate spanish story_9de2c361:
 
     # mc "Oh, just uhh{w=0.5}.{w=0.5}.{w=0.5}. Something I wanted to tell you."
-    mc "Ah, pasa que{w=0.5}.{w=0.5}.{w=0.5}. Quería decirte una cosa."
+    mc "Ah, es que{w=0.5}.{w=0.5}.{w=0.5}. Quería decirte una cosa."
 
 # game/story.rpy:44
 translate spanish story_5f14de55:
@@ -106,7 +106,7 @@ translate spanish story_e68df8fd:
 translate spanish story_2591d1bf:
 
     # w "{b}MONIKA!"
-    w "{b}¡MONIKA!"
+    w "¡MONIKA!"
 
 # game/story.rpy:53
 translate spanish story_6afb5269:
@@ -184,7 +184,7 @@ translate spanish story_e05625ad:
 translate spanish story_307ab046:
 
     # "After school ended, us members from the literature club went our separate ways, either to a higher education or a plain old job. I never really got to see them after graduation day."
-    "Al terminar el instituto, los miembros del club de literatura tomamos caminos separados, ya fuera para ir a la universidad o buscar un trabajo normal y corriente. La verdad es que no volví a verlas después del día de la graduación."
+    "Al terminar el instituto, los del club de literatura tomamos caminos distintos, ya fuera la universidad o un trabajo cualquiera. No volví a verlas tras la graduación."
 
 # game/story.rpy:100
 translate spanish story_6a646279:
@@ -196,7 +196,7 @@ translate spanish story_6a646279:
 translate spanish story_551add4b:
 
     # mc "Heh{w=0.5}.{w=0.5}.{w=0.5}."
-    mc "Menuda desgracia{w=0.5}.{w=0.5}.{w=0.5}."
+    mc "Je{w=0.5}.{w=0.5}.{w=0.5}."
 
 # game/story.rpy:105
 translate spanish story_e5134f53:
@@ -256,7 +256,7 @@ translate spanish story_1e466592:
 translate spanish story_b8f682ac:
 
     # "Given how stingy my job is with my checks, it takes a lot of time to save up enough to visit this place."
-    "Con lo tacaños que son en mi trabajo con las nóminas, me lleva bastante tiempo ahorrar lo suficiente como para dejarme caer por aquí."
+    "Con lo tacaños que son en mi trabajo con las nóminas, me cuesta bastante ahorrar lo suficiente para dejarme caer por allí."
 
 # game/story.rpy:117
 translate spanish story_f9e073b3:
@@ -268,7 +268,7 @@ translate spanish story_f9e073b3:
 translate spanish story_b3496338:
 
     # "Without even stopping back at my apartment, I make my way over to the Izakaya."
-    "Sin ni siquiera pasar antes por mi apartamento, pongo rumbo a Izakaya."
+    "Sin ni siquiera pasar antes por mi piso, pongo rumbo a la izakaya."
 
 # game/story.rpy:124
 translate spanish story_e59a0428:
@@ -280,7 +280,7 @@ translate spanish story_e59a0428:
 translate spanish story_6c868e54:
 
     # "The almost quiet and cozy atmosphere sets in, providing a great contrast to the chaoticness of work...{w=1} Given its one in the morning."
-    "Enseguida noto su ambiente acogedor y casi silencioso, lo cual supone un gran contraste con el caos del trabajo...{w=1} Teniendo en cuenta que es la una de la madrugada."
+    "Enseguida me envuelve su ambiente acogedor y casi silencioso, un gran contraste con el caos del trabajo...{w=1} Claro, siendo la una de la madrugada."
 
 # game/story.rpy:126
 translate spanish story_3d92afc8:
@@ -388,13 +388,13 @@ translate spanish story_1d2fb977:
 translate spanish story_61c917ba:
 
     # m "It's really you!"
-    m "¡Anda, pero si eres tu!"
+    m "¡Anda, pero si eres tú!"
 
 # game/story.rpy:159
 translate spanish story_c90ab91d:
 
     # "After having my suspicions confirmed, she walks over to my table, towering over me."
-    "Tras confirmar mis sospechas, se acerca a mi mesa, alzándose ante mí."
+    "Confirmadas mis sospechas, se acerca a mi mesa y se queda de pie frente a mí."
 
 # game/story.rpy:161
 translate spanish story_c8cf93c9:
@@ -424,7 +424,7 @@ translate spanish story_66371524:
 translate spanish story_05f9c0e2:
 
     # m "Soooo, [player]? What brings you to this part of town?~"
-    m "Y bueeeeno, ¿[player]? ¿Qué te trae por esta parte de la ciudad?"
+    m "Y bueeeno, [player], ¿qué te trae por esta parte de la ciudad?"
 
 # game/story.rpy:172
 translate spanish story_eb975014:
@@ -472,7 +472,7 @@ translate spanish story_92695e23:
 translate spanish story_4d7f29c3:
 
     # m "I had come out to try this place since I've seen it so much, but I ended up staying here too long!"
-    m "Había salido para probar este sitio de tanto que lo había visto, pero resulta que me he quedado demasiado tiempo."
+    m "Vine a probar este sitio de tanto que lo había visto, pero al final se me ha hecho tardísimo."
 
 # game/story.rpy:186
 translate spanish story_12ed7128:
@@ -550,7 +550,7 @@ translate spanish story_6ae58b30:
 translate spanish story_9a89913f:
 
     # "We both exchange phone numbers, and she sends me a text to confirm it's correct."
-    "Intercambiamos los números de teléfono y me envía un mensaje para comprobar que lo he escrito bien."
+    "Intercambiamos los números de teléfono y me envía un mensaje para comprobar que está bien."
 
 # game/story.rpy:212
 translate spanish story_9fa0a3f6:
@@ -628,7 +628,7 @@ translate spanish story_5270dcdb:
 translate spanish story_8b9724f5:
 
     # "The bill had been a lot higher than I anticipated, leaving me with little money to spare on myself."
-    "Es muchísimo más de lo que contaba, dejándome con poco dinero suelto para mí."
+    "La cuenta ha sido mucho más alta de lo que esperaba, dejándome sin apenas dinero para mí."
 
 # game/story.rpy:236
 translate spanish story_8346a97c:
@@ -688,7 +688,7 @@ translate spanish story_f6cdbd47:
 translate spanish story_467612af:
 
     # "{i}YAWN"
-    "Pufff..."
+    "*Bostezo*"
 
 # game/story.rpy:259
 translate spanish story_3cbc44e9:
@@ -772,7 +772,7 @@ translate spanish story_900af1fd:
 translate spanish story_48776e4b:
 
     # "Damn it, I gotta be there in five minutes!"
-    "¡Tengo que estar ahí en cinco minutos!"
+    "¡Joder, tengo que estar allí en cinco minutos!"
 
 # game/story.rpy:301
 translate spanish story_2bca70d2:
@@ -886,7 +886,7 @@ translate spanish story_8d97de84:
 translate spanish story_3b059c9b:
 
     # mc "Hang on..."
-    mc "Momento..."
+    mc "Un momento..."
 
 # game/story.rpy:346
 translate spanish story_7d701317:
@@ -904,7 +904,7 @@ translate spanish story_4128990f:
 translate spanish story_7f3979b0:
 
     # mc "{b}{i}pant, pant"
-    mc "Uf..."
+    mc "Uf... uf..."
 
 # game/story.rpy:349
 translate spanish story_fc42b14e:
@@ -946,7 +946,7 @@ translate spanish story_3308678a:
 translate spanish story_59ff39c9:
 
     # "Monika's now puzzled face chooses to believe me, and gives me two pats on the shoulder."
-    "El rostro ahora desconcertado de Monika decide creerme, y me da un par de palmaditas en el hombro."
+    "Aunque sigue desconcertada, Monika decide creerme y me da un par de palmaditas en el hombro."
 
 # game/story.rpy:380
 translate spanish story_d1232199:
@@ -1096,7 +1096,7 @@ translate spanish story_c415a345:
 translate spanish story_9cfeb4cf:
 
     # m "It's just that... my 'whoever wears the pants in the family' got laid off. My parents still want me to go to college, so I've always wanted to try my best to support them."
-    m "Es solo que... despidieron a quien 'lleva el pan a la mesa' en mi familia. Mis padres siguen queriendo que vaya a la universidad, así que he intentado hacer todo lo posible para ayudarles."
+    m "Es que... despidieron a quien 'lleva el pan a la mesa' en mi familia. Mis padres siguen queriendo que vaya a la universidad, así que he intentado hacer todo lo posible para ayudarles."
 
 # game/story.rpy:438
 translate spanish story_e7a892e5:
@@ -1186,13 +1186,13 @@ translate spanish story_1019f727:
 translate spanish story_3244a06c:
 
     # mc "I'll pay for it, don't worry about it."
-    mc "Pagaré esto, no te preocupes."
+    mc "Pago yo, no te preocupes."
 
 # game/story.rpy:465
 translate spanish story_bd6de0cf:
 
     # m "It's fine, I can pay for it."
-    m "Tranqui, puedo pagarlo."
+    m "No pasa nada, puedo pagarlo yo."
 
 # game/story.rpy:467
 translate spanish story_04636b15:
@@ -1408,13 +1408,13 @@ translate spanish story_3cf8ac8c:
 translate spanish story_e10f05af:
 
     # m "The Izakaya from yesterday is still open?"
-    m "¿La izakaya de ayer todavía sigue abierta?"
+    m "¿La izakaya de ayer sigue abierta?"
 
 # game/story.rpy:619
 translate spanish story_70c47846:
 
     # mc "I guess, they usually stay open late into the night."
-    mc "Supongo, suelen quedarse abiertos hasta muy tarde."
+    mc "Supongo, suelen cerrar muy tarde."
 
 # game/story.rpy:620
 translate spanish story_38cf5cdb:
@@ -1450,7 +1450,7 @@ translate spanish story_e0795bc7:
 translate spanish story_49d1a377:
 
     # mc "Do you wanna hang out at the Izakaya for a bit? We didn't have much of a chance last night..."
-    mc "¿Te apetece que pasemos un rato en la Izakaya? Anoche no tuvimos mucha oportunidad de hacerlo..."
+    mc "¿Te apetece que pasemos un rato en la izakaya? Anoche no tuvimos mucha oportunidad de hacerlo..."
 
 # game/story.rpy:631
 translate spanish story_c14a88a5:
@@ -1486,7 +1486,7 @@ translate spanish story_1046a877:
 translate spanish story_613d90f0:
 
     # "We both entered the Izakaya, which was still brimming with life despite being this late."
-    "Ambos entramos, el local sigue rebosando de vida a pesar de lo tarde que es."
+    "Entramos al local, que sigue rebosando vida a pesar de lo tarde que es."
 
 # game/story.rpy:651
 translate spanish story_9a5d387c:
@@ -1504,7 +1504,7 @@ translate spanish story_3728caaa:
 translate spanish story_9c786b25:
 
     # m "No, not really, I don't really have time to go out with friends to places like these."
-    m "Sinceramente, no. Pasa que no tengo mucho tiempo para salir con mis amigos a sitios como este."
+    m "La verdad es que no. Lo que pasa es que no tengo mucho tiempo para salir con mis amigos a sitios como este."
 
 # game/story.rpy:656
 translate spanish story_eeb78383:
@@ -1528,13 +1528,13 @@ translate spanish story_dd8f5430:
 translate spanish story_8791e77f:
 
     # "Monika ended up drinking at least three margaritas that night."
-    "Al final Monika acabó bebiéndose al menos unas tres de esas margaritas."
+    "Al final, Monika acabó tomándose al menos tres margaritas aquella noche."
 
 # game/story.rpy:668
 translate spanish story_8505011d:
 
     # "As we were both drinking the night away, I felt the urge to tell her the question that I've been meaning to ask her all these years."
-    "Mientras pasábamos la noche bebiendo, sentí la necesidad de hacerle la pregunta que llevaba todos estos años queriendo hacerle."
+    "Mientras pasábamos la noche bebiendo, sentí el impulso de hacerle por fin la pregunta que llevaba años guardándome."
 
 # game/story.rpy:669
 translate spanish story_42c45981:
@@ -1594,7 +1594,7 @@ translate spanish story_10f2b1d5:
 translate spanish story_06dd914d:
 
     # mc "Well, there was one time. Right in this place actually."
-    mc "Venga, hubo una vez. Justamente en este lugar."
+    mc "Bueno, sí que hubo una vez. Precisamente aquí."
 
 # game/story.rpy:685
 translate spanish story_a0f26c28:
@@ -1612,7 +1612,7 @@ translate spanish story_cbb84cb0:
 translate spanish story_24d83240:
 
     # mc "So I invited them to the Izakaya. The atmosphere was tense at first... but slowly, we started to enjoy ourselves and it slowly became like old times."
-    mc "Así que los invité al Izakaya. El ambiente era un poco tenso al principio, pero poco a poco empezamos a pasarlo bien y volvió a ser como en los viejos tiempos."
+    mc "Así que los invité a la izakaya. El ambiente era un poco tenso al principio, pero poco a poco empezamos a pasarlo bien y volvió a ser como en los viejos tiempos."
 
 # game/story.rpy:688
 translate spanish story_1d8e677f:
@@ -1672,7 +1672,7 @@ translate spanish story_c28850fb:
 translate spanish story_cf1adef2:
 
     # mc "Yeah."
-    mc "Ni que lo digas.."
+    mc "Ni que lo digas..."
 
 # game/story.rpy:715
 translate spanish story_1f14bf2f:
@@ -1684,7 +1684,7 @@ translate spanish story_1f14bf2f:
 translate spanish story_1dbe3594:
 
     # mc "You know... I think we both had just a {cps=15}liiiiitle{/cps} too much."
-    mc "Peeero... Creo que los dos hemos bebido un {cps=15}poquitiiito{/cps} de más."
+    mc "Oye... Creo que los dos hemos bebido un {cps=15}poquitiiito{/cps} de más."
 
 # game/story.rpy:718
 translate spanish story_46454de8:
@@ -1696,7 +1696,7 @@ translate spanish story_46454de8:
 translate spanish story_c3528e42:
 
     # "As she says that, she trips over herself, but I manage to catch her in time."
-    "Justo al decir eso, se tropieza consigo misma, pero consigo atraparla a tiempo."
+    "Justo al decir eso, se tropieza, pero logro sujetarla a tiempo."
 
 # game/story.rpy:722
 translate spanish story_d4cd93fd:
@@ -1714,7 +1714,7 @@ translate spanish story_1c8ec401:
 translate spanish story_4beba7ad:
 
     # "This precarious situation... I have my arms holding her steady and she's giving me this look of thanks..."
-    "Menuda situación más precaria... La sostengo con mis brazos para que no se caiga y ella me dedica una mirada de agradecimiento..."
+    "Menuda situación más delicada... La sujeto entre mis brazos para que no pierda el equilibrio mientras me dedica una mirada de agradecimiento..."
 
 # game/story.rpy:727
 translate spanish story_5d95360a:
@@ -1798,7 +1798,7 @@ translate spanish story_3f58903d:
 translate spanish story_2cbdc027:
 
     # "Monika doesn't look back at me, however, I can tell she isn't repulsed or disgusted by my question."
-    "Monika sigue sin mirarme, pero se nota que mi declaración no le ha dado asco ni repulsión."
+    "Monika sigue sin mirarme, pero se nota que mi declaración no le ha incomodado ni le ha causado rechazo."
 
 # game/story.rpy:749
 translate spanish story_3f255909:
@@ -1924,7 +1924,7 @@ translate spanish story_20b30f8b:
 translate spanish story_92f4859c:
 
     # m "Yeah! Gosh, I think the drinks are doing that..."
-    m "¡Eso! Madre mía, creo que es cosa de beber tanto..."
+    m "¡Eso! Madre mía, creo que se me están subiendo las copas..."
 
 # game/story.rpy:789
 translate spanish story_b72a1ed5:
@@ -1978,7 +1978,7 @@ translate spanish story_4371cd6d:
 translate spanish story_b1d39038:
 
     # "We both walk down the street, with a newfound spring in my step."
-    "Ambos caminamos por la calle, noto una energía renovada en cada uno de mis pasos."
+    "Caminamos juntos calle abajo con una energía renovada en cada paso."
 
 translate spanish strings:
 
@@ -2032,9 +2032,29 @@ translate spanish strings:
 
     # game/story.rpy:266
     old "Sure!!"
-    new "¡¡Claro!!"
+    new "¡Claro!"
 
     # game/story.rpy:266
     old "See you soon. {emoji=halo}"
     new "Nos vemos pronto. {emoji=halo}"
+
+    # game/story.rpy:307
+    old "{size=+20}Later that night...{/size}"
+    new "{size=+20}Más tarde esa noche...{/size}"
+
+    # game/definitions/definitions.rpy:1504
+    old "Student"
+    new "Estudiante"
+
+    # game/definitions/definitions.rpy:1505
+    old "Waitress"
+    new "Camarera"
+
+    # game/definitions/definitions.rpy:1506
+    old "Both"
+    new "Ambos"
+
+    # game/definitions/definitions.rpy:1507
+    old "Waiter"
+    new "Camarero"
 
